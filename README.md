@@ -4,7 +4,9 @@ ISD211 Final Project: from raw data to predictive insights.
 
 **Student:** Osama Adel Saber (20233772)
 
-**Google Colab notebook:** _paste link_
+**Google Colab notebook:** https://colab.research.google.com/drive/1pStGUbqzilwWYZwK_hmWzCAK-j9SRWEu
+
+**GitHub repository:** https://github.com/OsNamkey/telecom-churn-prediction
 
 ## The data
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) (IBM sample data): 7,043 customers, 21 columns.
