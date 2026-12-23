@@ -1,0 +1,17 @@
+Column,Error added,Cells / rows
+MonthlyCharges,Value blanked (missing),150
+tenure,Value blanked (missing),120
+PaymentMethod,Value blanked (missing),100
+gender,Value blanked (missing),80
+Contract,Value blanked (missing),60
+gender,"Different spellings (male, M, female, F)",700
+Contract,Capital letters,500
+PaymentMethod,Extra spaces and small letters,400
+Partner,Short forms Y / N,300
+MonthlyCharges,Negative charge (impossible),30
+tenure,999 months (unrealistic),25
+MonthlyCharges,Extreme outlier (10 times bigger),30
+MonthlyCharges,Saved as text with $,300
+tenure,Saved as text with 'months',200
+DataSource,Useless column with one value,7043
+(whole row),Duplicate records,150
